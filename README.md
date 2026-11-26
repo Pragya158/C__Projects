@@ -12,6 +12,8 @@ It performs basic arithmetic operations such as Addition , Subtraction , Multipl
 - Menu-driven protgram using "switch-case".
 - Runs continuously until the user selects Exit.
 
+---
+
 🛠 Concepts Used 
 This project demonstrates the following C programming concepts :-
 - Variables 
@@ -22,6 +24,8 @@ This project demonstrates the following C programming concepts :-
 - Arithmetic operators 
 - User input and output 
 
+---
+
 💡 How It Works
 1. The program displays a menu with five options.
 2. The user enters a choice from 1 to 5.
@@ -29,6 +33,8 @@ This project demonstrates the following C programming concepts :-
 4. For options 1-4 , the program takes two numbers as input.
 5. In division , the program checks whether the second number is zero to prevent division by zero.
 6. The calculator continues running until the user selects 5 (Exit).
+
+---
 
 ▶ How to Run
 
@@ -41,6 +47,7 @@ gcc calculator.c -o calculator
 ```bash 
 ./calculator 
 ```
+---
 
 📸 Output Screenshots
 
@@ -62,8 +69,12 @@ gcc calculator.c -o calculator
 ### 6. Invalid Input Handling (Default Case)
 ![Invalid Choice](images/invalid__choice.png)
 
+---
+
 📚 What I Learned
 Through this project , I practiced using loops, switch-case, conditional statements, function like `printf()` and `scanf()` and arithmetic operations in C.
 
 👩‍💻 Author
 **Pragya Rathore**
+
+---
